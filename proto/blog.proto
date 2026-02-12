@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package blog;
+
+service BlogService {
+  rpc CreatePost (CreatePostRequest) returns (CreatePostResponse);
+}
+
+message CreatePostRequest {
+  string title = 1;
+  string content = 2;
+  string token = 3;
+}
+
+message CreatePostResponse {
+  string message = 1;
+}
